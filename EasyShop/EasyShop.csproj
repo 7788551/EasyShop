@@ -1,0 +1,500 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{9AD7BB30-5C60-4574-9846-7052A17CB5F5}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>EasyShop</RootNamespace>
+    <AssemblyName>EasyShop</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44302</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.2.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.9\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.9.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.2.9\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.2.9\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.9\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.9\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.9\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="WebGrease">
+      <Private>True</Private>
+      <HintPath>..\packages\WebGrease.1.6.0\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime">
+      <Private>True</Private>
+      <HintPath>..\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Controllers\AccountController.cs" />
+    <Compile Include="Controllers\AdminController.cs" />
+    <Compile Include="Controllers\HomeController.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Models\ContactEnquiry.cs" />
+    <Compile Include="Models\Products.cs" />
+    <Compile Include="Models\User.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\assets\css\main.css" />
+    <Content Include="Content\assets\img\about\about-portrait-1.png" />
+    <Content Include="Content\assets\img\about\about-portrait-16.png" />
+    <Content Include="Content\assets\img\about\about-portrait-4.png" />
+    <Content Include="Content\assets\img\apple-touch-icon.png" />
+    <Content Include="Content\assets\img\favicon.png" />
+    <Content Include="Content\assets\img\person\person-f-10.png" />
+    <Content Include="Content\assets\img\person\person-f-2.png" />
+    <Content Include="Content\assets\img\person\person-f-7.png" />
+    <Content Include="Content\assets\img\person\person-f-8.png" />
+    <Content Include="Content\assets\img\person\person-f-9.png" />
+    <Content Include="Content\assets\img\person\person-m-1.png" />
+    <Content Include="Content\assets\img\person\person-m-3.png" />
+    <Content Include="Content\assets\img\person\person-m-6.png" />
+    <Content Include="Content\assets\img\person\person-m-7.png" />
+    <Content Include="Content\assets\img\person\person-m-9.png" />
+    <Content Include="Content\assets\img\product\product-1-variant.png" />
+    <Content Include="Content\assets\img\product\product-1.png" />
+    <Content Include="Content\assets\img\product\product-10.png" />
+    <Content Include="Content\assets\img\product\product-11.png" />
+    <Content Include="Content\assets\img\product\product-12.png" />
+    <Content Include="Content\assets\img\product\product-2-variant.png" />
+    <Content Include="Content\assets\img\product\product-2.png" />
+    <Content Include="Content\assets\img\product\product-3.png" />
+    <Content Include="Content\assets\img\product\product-4-variant.png" />
+    <Content Include="Content\assets\img\product\product-4.png" />
+    <Content Include="Content\assets\img\product\product-5-variant.png" />
+    <Content Include="Content\assets\img\product\product-5.png" />
+    <Content Include="Content\assets\img\product\product-6-variant.png" />
+    <Content Include="Content\assets\img\product\product-6.png" />
+    <Content Include="Content\assets\img\product\product-7-variant.png" />
+    <Content Include="Content\assets\img\product\product-7.png" />
+    <Content Include="Content\assets\img\product\product-8-variant.png" />
+    <Content Include="Content\assets\img\product\product-8.png" />
+    <Content Include="Content\assets\img\product\product-9.png" />
+    <Content Include="Content\assets\img\product\product-details-1.png" />
+    <Content Include="Content\assets\img\product\product-details-2.png" />
+    <Content Include="Content\assets\img\product\product-details-3.png" />
+    <Content Include="Content\assets\img\product\product-details-4.png" />
+    <Content Include="Content\assets\img\product\product-f-1.png" />
+    <Content Include="Content\assets\img\product\product-f-11.png" />
+    <Content Include="Content\assets\img\product\product-f-13.png" />
+    <Content Include="Content\assets\img\product\product-f-18.png" />
+    <Content Include="Content\assets\img\product\product-f-2.png" />
+    <Content Include="Content\assets\img\product\product-f-4.png" />
+    <Content Include="Content\assets\img\product\product-f-5.png" />
+    <Content Include="Content\assets\img\product\product-f-6.png" />
+    <Content Include="Content\assets\img\product\product-f-7.png" />
+    <Content Include="Content\assets\img\product\product-f-8.png" />
+    <Content Include="Content\assets\img\product\product-m-1.png" />
+    <Content Include="Content\assets\img\product\product-m-11.png" />
+    <Content Include="Content\assets\img\product\product-m-12.png" />
+    <Content Include="Content\assets\img\product\product-m-19.png" />
+    <Content Include="Content\assets\img\product\product-m-2.png" />
+    <Content Include="Content\assets\img\product\product-m-3.png" />
+    <Content Include="Content\assets\img\product\product-m-4.png" />
+    <Content Include="Content\assets\img\product\product-m-5.png" />
+    <Content Include="Content\assets\img\product\product-m-6.png" />
+    <Content Include="Content\assets\img\product\product-m-7.png" />
+    <Content Include="Content\assets\img\product\product-m-8.png" />
+    <Content Include="Content\assets\js\main.js" />
+    <Content Include="Content\assets\scss\Readme.txt" />
+    <Content Include="Content\assets\vendor\aos\aos.cjs.js" />
+    <Content Include="Content\assets\vendor\aos\aos.css" />
+    <Content Include="Content\assets\vendor\aos\aos.esm.js" />
+    <Content Include="Content\assets\vendor\aos\aos.js" />
+    <Content Include="Content\assets\vendor\bootstrap-icons\bootstrap-icons.css" />
+    <Content Include="Content\assets\vendor\bootstrap-icons\bootstrap-icons.min.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-grid.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-grid.min.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-grid.rtl.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-grid.rtl.min.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-reboot.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-reboot.min.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.min.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-utilities.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-utilities.min.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.min.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap.min.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap.rtl.css" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap.rtl.min.css" />
+    <Content Include="Content\assets\vendor\bootstrap\js\bootstrap.bundle.js" />
+    <Content Include="Content\assets\vendor\bootstrap\js\bootstrap.bundle.min.js" />
+    <Content Include="Content\assets\vendor\bootstrap\js\bootstrap.esm.js" />
+    <Content Include="Content\assets\vendor\bootstrap\js\bootstrap.esm.min.js" />
+    <Content Include="Content\assets\vendor\bootstrap\js\bootstrap.js" />
+    <Content Include="Content\assets\vendor\bootstrap\js\bootstrap.min.js" />
+    <Content Include="Content\assets\vendor\drift-zoom\drift-basic.css" />
+    <Content Include="Content\assets\vendor\drift-zoom\drift-basic.min.css" />
+    <Content Include="Content\assets\vendor\drift-zoom\Drift.js" />
+    <Content Include="Content\assets\vendor\drift-zoom\Drift.min.js" />
+    <Content Include="Content\assets\vendor\glightbox\css\glightbox.css" />
+    <Content Include="Content\assets\vendor\glightbox\css\glightbox.min.css" />
+    <Content Include="Content\assets\vendor\glightbox\js\glightbox.js" />
+    <Content Include="Content\assets\vendor\glightbox\js\glightbox.min.js" />
+    <Content Include="Content\assets\vendor\imagesloaded\imagesloaded.pkgd.min.js" />
+    <Content Include="Content\assets\vendor\isotope-layout\isotope.pkgd.js" />
+    <Content Include="Content\assets\vendor\isotope-layout\isotope.pkgd.min.js" />
+    <Content Include="Content\assets\vendor\php-email-form\validate.js" />
+    <Content Include="Content\assets\vendor\purecounter\purecounter_vanilla.js" />
+    <Content Include="Content\assets\vendor\swiper\swiper-bundle.min.css" />
+    <Content Include="Content\assets\vendor\swiper\swiper-bundle.min.js" />
+    <Content Include="Content\Dashboard\assets\css\app.min.css" />
+    <Content Include="Content\Dashboard\assets\css\icons.min.css" />
+    <Content Include="Content\Dashboard\assets\images\authentication.svg" />
+    <Content Include="Content\Dashboard\assets\images\bg-profile.html" />
+    <Content Include="Content\Dashboard\assets\images\favicon.ico" />
+    <Content Include="Content\Dashboard\assets\images\gallery\1.jpg" />
+    <Content Include="Content\Dashboard\assets\images\gallery\2.jpg" />
+    <Content Include="Content\Dashboard\assets\images\gallery\3.jpg" />
+    <Content Include="Content\Dashboard\assets\images\gallery\4.jpg" />
+    <Content Include="Content\Dashboard\assets\images\gallery\5.jpg" />
+    <Content Include="Content\Dashboard\assets\images\gallery\6.jpg" />
+    <Content Include="Content\Dashboard\assets\images\gallery\7.jpg" />
+    <Content Include="Content\Dashboard\assets\images\gallery\8.jpg" />
+    <Content Include="Content\Dashboard\assets\images\gallery\9.jpg" />
+    <Content Include="Content\Dashboard\assets\images\landing\bg-pattern.svg" />
+    <Content Include="Content\Dashboard\assets\images\logo-dark.png" />
+    <Content Include="Content\Dashboard\assets\images\logo-light.png" />
+    <Content Include="Content\Dashboard\assets\images\logo-sm.png" />
+    <Content Include="Content\Dashboard\assets\images\products\bags.jpg" />
+    <Content Include="Content\Dashboard\assets\images\products\dresses.jpg" />
+    <Content Include="Content\Dashboard\assets\images\products\headphone.jpg" />
+    <Content Include="Content\Dashboard\assets\images\products\shoes.jpg" />
+    <Content Include="Content\Dashboard\assets\images\small\img-1.jpg" />
+    <Content Include="Content\Dashboard\assets\images\small\img-2.jpg" />
+    <Content Include="Content\Dashboard\assets\images\small\img-3.jpg" />
+    <Content Include="Content\Dashboard\assets\images\small\img-4.jpg" />
+    <Content Include="Content\Dashboard\assets\images\small\img-5.jpg" />
+    <Content Include="Content\Dashboard\assets\images\small\img-6.jpg" />
+    <Content Include="Content\Dashboard\assets\images\small\img-7.jpg" />
+    <Content Include="Content\Dashboard\assets\images\small\img-8.jpg" />
+    <Content Include="Content\Dashboard\assets\images\small\img-9.jpg" />
+    <Content Include="Content\Dashboard\assets\images\small\responsive.jpg" />
+    <Content Include="Content\Dashboard\assets\images\svg\404-error.svg" />
+    <Content Include="Content\Dashboard\assets\images\svg\429-error.svg" />
+    <Content Include="Content\Dashboard\assets\images\svg\500-error.svg" />
+    <Content Include="Content\Dashboard\assets\images\svg\503-error.svg" />
+    <Content Include="Content\Dashboard\assets\images\svg\card-bg.svg" />
+    <Content Include="Content\Dashboard\assets\images\svg\coming-soon.svg" />
+    <Content Include="Content\Dashboard\assets\images\svg\confirmation-email.svg" />
+    <Content Include="Content\Dashboard\assets\images\svg\logout.svg" />
+    <Content Include="Content\Dashboard\assets\images\svg\maintenance-1.svg" />
+    <Content Include="Content\Dashboard\assets\images\svg\offline.svg" />
+    <Content Include="Content\Dashboard\assets\images\svg\shape.html" />
+    <Content Include="Content\Dashboard\assets\images\users\user-10.jpg" />
+    <Content Include="Content\Dashboard\assets\images\users\user-11.jpg" />
+    <Content Include="Content\Dashboard\assets\images\users\user-12.jpg" />
+    <Content Include="Content\Dashboard\assets\images\users\user-13.jpg" />
+    <Content Include="Content\Dashboard\assets\images\users\user-14.jpg" />
+    <Content Include="Content\Dashboard\assets\images\users\user-15.jpg" />
+    <Content Include="Content\Dashboard\assets\images\users\user-2.jpg" />
+    <Content Include="Content\Dashboard\assets\images\users\user-3.jpg" />
+    <Content Include="Content\Dashboard\assets\images\users\user-4.jpg" />
+    <Content Include="Content\Dashboard\assets\images\users\user-5.jpg" />
+    <Content Include="Content\Dashboard\assets\images\users\user-6.jpg" />
+    <Content Include="Content\Dashboard\assets\images\users\user-8.jpg" />
+    <Content Include="Content\Dashboard\assets\images\users\user-9.jpg" />
+    <Content Include="Content\Dashboard\assets\js\app.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\analytics-dashboard.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-area.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-bar.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-boxplot.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-bubble.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-candlestick.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-column.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-funnel.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-heatmap.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-line.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-mixed.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-pie.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-polararea.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-radar.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-radialbar.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-range-area.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-scatter.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-timeline.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\apexcharts-treemap.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\canada-map.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\coming-soon.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\datatable.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\demo.calendar.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\ecommerce-dashboard.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\form-picker.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\glightbox.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\google-maps-init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\iraq-map.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\quilljs.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\russia-map.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\spain-map.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\us-lcc-en-map.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\us-merc-en-map.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\us-mill-en-map.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\vector-maps.init.js" />
+    <Content Include="Content\Dashboard\assets\js\pages\widgets.init.js" />
+    <Content Include="Content\Dashboard\assets\libs\apexcharts\apexcharts.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\bootstrap\js\bootstrap.bundle.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-bs5\css\dataTables.bootstrap5.min.css" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-bs5\js\dataTables.bootstrap5.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-buttons-bs5\css\buttons.bootstrap5.min.css" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-buttons-bs5\js\buttons.bootstrap5.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-buttons\js\buttons.colVis.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-buttons\js\buttons.flash.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-buttons\js\buttons.html5.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-buttons\js\buttons.print.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-buttons\js\dataTables.buttons.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-keytable-bs5\css\keyTable.bootstrap5.min.css" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-keytable-bs5\js\keyTable.bootstrap5.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-keytable\js\dataTables.keyTable.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-responsive-bs5\css\responsive.bootstrap5.min.css" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-responsive-bs5\js\responsive.bootstrap5.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-responsive\js\dataTables.responsive.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-select-bs5\css\select.bootstrap5.min.css" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-select-bs5\js\select.bootstrap5.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net-select\js\dataTables.select.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\datatables.net\js\jquery.dataTables.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\feather-icons\feather.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\flatpickr\flatpickr.min.css" />
+    <Content Include="Content\Dashboard\assets\libs\flatpickr\flatpickr.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\fullcalendar\index.global.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\glightbox\css\glightbox.min.css" />
+    <Content Include="Content\Dashboard\assets\libs\glightbox\js\glightbox.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\gmaps\gmaps.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\jquery-countdown\jquery.countdown.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\jquery.counterup\jquery.counterup.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\jquery\jquery.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\jsvectormap\css\jsvectormap.min.css" />
+    <Content Include="Content\Dashboard\assets\libs\jsvectormap\js\jsvectormap.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\jsvectormap\maps\world-merc.js" />
+    <Content Include="Content\Dashboard\assets\libs\moment\min\moment.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\node-waves\waves.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\quill\quill.bubble.css" />
+    <Content Include="Content\Dashboard\assets\libs\quill\quill.core.js" />
+    <Content Include="Content\Dashboard\assets\libs\quill\quill.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\quill\quill.snow.css" />
+    <Content Include="Content\Dashboard\assets\libs\simplebar\simplebar.min.js" />
+    <Content Include="Content\Dashboard\assets\libs\waypoints\lib\jquery.waypoints.min.js" />
+    <Content Include="favicon.ico" />
+    <Content Include="Global.asax" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Views\Web.config" />
+    <Content Include="Views\_ViewStart.cshtml" />
+    <Content Include="Views\Shared\Error.cshtml" />
+    <Content Include="Views\Shared\_Layout.cshtml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Content\Dashboard\assets\images\UploadProducts\" />
+    <Folder Include="Scripts\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\assets\img\blog\blog-hero-2.webp" />
+    <Content Include="Content\assets\img\blog\blog-hero-7.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-1.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-2.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-3.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-4.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-5.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-6.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-9.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-portrait-1.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-portrait-2.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-square-1.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-square-2.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-square-3.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-square-4.webp" />
+    <Content Include="Content\assets\img\blog\blog-post-square-5.webp" />
+    <Content Include="Content\assets\img\logo.webp" />
+    <Content Include="Content\assets\img\product\product-details-5.webp" />
+    <Content Include="Content\assets\vendor\aos\aos.js.map" />
+    <Content Include="Content\assets\vendor\bootstrap-icons\bootstrap-icons.json" />
+    <Content Include="Content\assets\vendor\bootstrap-icons\bootstrap-icons.scss" />
+    <Content Include="Content\assets\vendor\bootstrap-icons\fonts\bootstrap-icons.woff" />
+    <Content Include="Content\assets\vendor\bootstrap-icons\fonts\bootstrap-icons.woff2" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-grid.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-grid.min.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-grid.rtl.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-grid.rtl.min.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-reboot.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-reboot.min.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.min.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-utilities.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-utilities.min.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.min.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap.min.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap.rtl.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\css\bootstrap.rtl.min.css.map" />
+    <Content Include="Content\assets\vendor\bootstrap\js\bootstrap.bundle.js.map" />
+    <Content Include="Content\assets\vendor\bootstrap\js\bootstrap.bundle.min.js.map" />
+    <Content Include="Content\assets\vendor\bootstrap\js\bootstrap.esm.js.map" />
+    <Content Include="Content\assets\vendor\bootstrap\js\bootstrap.esm.min.js.map" />
+    <Content Include="Content\assets\vendor\bootstrap\js\bootstrap.js.map" />
+    <Content Include="Content\assets\vendor\bootstrap\js\bootstrap.min.js.map" />
+    <Content Include="Content\assets\vendor\drift-zoom\Drift.min.js.map" />
+    <Content Include="Content\assets\vendor\purecounter\purecounter_vanilla.js.map" />
+    <Content Include="Content\assets\vendor\swiper\swiper-bundle.min.js.map" />
+    <Content Include="Content\Dashboard\assets\fonts\materialdesignicons-webfont6937.eot" />
+    <Content Include="Content\Dashboard\assets\fonts\materialdesignicons-webfont6937.ttf" />
+    <Content Include="Content\Dashboard\assets\fonts\materialdesignicons-webfont6937.woff" />
+    <Content Include="Content\Dashboard\assets\fonts\materialdesignicons-webfont6937.woff2" />
+    <Content Include="Content\Dashboard\assets\fonts\materialdesignicons-webfontd41d.eot" />
+    <None Include="packages.config" />
+    <Content Include="Views\Home\Index.cshtml" />
+    <Content Include="Views\Shared\_AdminLayout.cshtml" />
+    <Content Include="Views\Admin\Dashboard.cshtml" />
+    <Content Include="Views\Home\About.cshtml" />
+    <Content Include="Views\Home\OurProducts.cshtml" />
+    <Content Include="Views\Home\Contact.cshtml" />
+    <Content Include="Views\Admin\AddProducts.cshtml" />
+    <Content Include="Views\Admin\ProductLists.cshtml" />
+    <Content Include="Views\Admin\EditPrpduct.cshtml" />
+    <Content Include="Views\Account\LogIn.cshtml" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>65260</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44302/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target> -->
+</Project>

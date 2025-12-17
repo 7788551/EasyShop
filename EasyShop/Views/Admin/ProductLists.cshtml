@@ -1,0 +1,99 @@
+﻿@model List<EasyShop.Models.Products>
+@{
+    ViewBag.Title = "ProductLists";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+<div class="container-xxl">
+
+    <div class="py-3 d-flex align-items-sm-center flex-sm-row flex-column">
+        <div class="flex-grow-1">
+            <h4 class="fs-18 fw-semibold m-0">Data Tables</h4>
+        </div>
+
+        <div class="text-end">
+            <ol class="breadcrumb m-0 py-0">
+                <li class="breadcrumb-item"><a href="javascript: void(0);">Product Lists</a></li>
+            </ol>
+        </div>
+    </div>
+    <div class="col-md-5">
+        @if (TempData["ProductSuccMsg"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                @TempData["ProductSuccMsg"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        }
+    </div>
+    <!-- Scroll - Horizontal Datatable -->
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Scroll Horizontal Datatable</h5>
+                </div><!-- end card header -->
+
+                <div class="card-body">
+                    <table id="scroll-horizontal-datatable" class="table table-striped w-100 nowrap">
+                        <thead>
+                            <tr>
+                                <th>S. no.</th>
+                                <th>ProductName</th>
+                                <th>Product Description</th>
+                                <th>Actual Price</th>
+                                <th>Selling Price</th>
+                                <th>Stock</th>
+                                <th>Cover Img</th>
+                                <th>Secong Img</th>
+                                <th>Third Img</th>
+                                <th>Fourth Img</th>
+                                <th>Created date</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @{
+                                int sno = 1;
+                            }
+
+                            @foreach (var items in Model)
+                            {
+                                <tr>
+                                    <td>@sno</td>
+                                    <td>@items.ProductName</td>
+                                    <td>@items.ProductDescription</td>
+                                    <td>@items.ActualPrice</td>
+                                    <td>@items.SellingPrice</td>
+                                    <td>@items.Stock</td>
+                                    <td>
+                                        <img src="~/Content/Dashboard/assets/images/UploadProducts/@items.CoverImgName" style="height:50px; width:50px;" />
+                                    </td>
+                                    <td>
+                                        <img src="~/Content/Dashboard/assets/images/UploadProducts/@items.SecongImgName" style="height:50px; width:50px;" />
+                                    </td>
+                                    <td>
+                                        <img src="~/Content/Dashboard/assets/images/UploadProducts/@items.ThirdImgName" style="height:50px; width:50px;" />
+                                    </td>
+                                    <td>
+                                        <img src="~/Content/Dashboard/assets/images/UploadProducts/@items.FourthImgName" style="height:50px; width:50px;" />
+                                    </td>
+                                    <td>@items.Created_dt</td>
+                                    <td>
+                                        <a href="@Url.Action("EditPrpduct" , "Admin" , new {ProductID = @items.ProductID})">Update</a>
+                                        <form action="@Url.Action("DeleteProducts", "Admin")" method="post">
+                                            <input type="hidden" name="ProductID" value="@items.ProductID" />
+                                            <button type="submit">Delete</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                                sno++;
+                            }
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</div>

@@ -1,0 +1,28 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>LogIn</title>
+</head>
+<body>
+    <div>
+        <div>
+            <h2>@TempData["ErrMsg"]</h2>
+            <form action="@Url.Action("LogIn", "Account")" method="post">
+                <label>Email</label>
+                <input type="email" name="UserEmail" placeholder="Enter Email" />
+                <br />
+                <label>Password</label>
+                <input type="password" name="Password" placeholder="Enter Password" />
+                <input type="submit" value="LogIn" />
+            </form>
+        </div>
+    </div>
+</body>
+</html>
